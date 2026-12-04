@@ -1,5 +1,17 @@
 # Changelog
 
+## quicopt 0.9.1
+
+- `DEFAULT_BASE_URL`, where
+  [`solve()`](https://rdrr.io/r/base/solve.html) and
+  [`submit()`](https://quicopt.github.io/quicopt-r/reference/submit.md)
+  send a model unless given another `base_url`, is now
+  `https://api.quicopt.com`, Quicopt’s own address for the service.
+  Versions 0.8.0 to 0.9.0 reached the same service at
+  `https://quicoptapi.pgi.fz-juelich.de`. Your key works at both
+  addresses, and the results are the same. The former address keeps
+  working, so code that passes it as `base_url` runs unchanged.
+
 ## quicopt 0.9.0
 
 - Breaking: `n =` and `scenarios =`, the argument names that 0.7.0
